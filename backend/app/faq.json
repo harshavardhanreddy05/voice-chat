@@ -1,0 +1,27 @@
+[
+  {
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, go to the login page and click \"Forgot Password\". Follow the instructions in the email we send you.",
+    "keywords": ["reset", "password", "forgot"]
+  },
+  {
+    "question": "What are your support hours?",
+    "answer": "Our support team is available Monday through Friday, 9 AM to 6 PM local time.",
+    "keywords": ["support", "hours", "open", "time"]
+  },
+  {
+    "question": "Can I cancel my subscription?",
+    "answer": "Yes, you can cancel your subscription from your account settings page. Visit the billing section and select Cancel Subscription.",
+    "keywords": ["cancel", "subscription", "billing"]
+  },
+  {
+    "question": "How do I update my payment method?",
+    "answer": "To update your payment method, go to your account settings and open the billing options. Add a new card or edit your existing payment information.",
+    "keywords": ["payment", "card", "billing", "update"]
+  },
+  {
+    "question": "Where can I find the invoice?",
+    "answer": "Your invoices are available on the billing page under transaction history. Download any invoice as a PDF from there.",
+    "keywords": ["invoice", "receipt", "billing", "transaction"]
+  }
+]
